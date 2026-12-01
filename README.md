@@ -1,2 +1,0 @@
-# myportofolio
-my portofolio
