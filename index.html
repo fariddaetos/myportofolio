@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Farid Daeto Saputra</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Canvas efek bintang jatuh & bergerak (aktif saat mode gelap) -->
+  <canvas id="starfield" aria-hidden="true"></canvas>
+
+  <!-- ================= NAVBAR ================= -->
+  <header>
+    <div class="container nav-wrapper">
+      <a href="#home" class="brand">MY PORTOFOLIO</a>
+
+      <div class="nav-right">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Ganti Mode Terang atau Gelap">
+          <span id="themeIcon">🌙</span>
+          <span id="themeLabel">Gelap</span>
+        </button>
+
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Buka Menu">☰</button>
+      </div>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#aboutme">About Me</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#proyek">Proyek</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#certification">Certification</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= 1. HOME ================= -->
+    <section id="home" class="hero">
+      <div class="container hero-center">
+        <h1>Hallo I'm Farid Daeto Saputra</h1>
+        <div class="hero-actions">
+          <a href="#proyek" class="btn-primary">Lihat Proyek</a>
+          <a href="#kontak" class="btn-secondary">Hubungi Saya</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 2. ABOUT ME ================= -->
+    <section id="aboutme" class="split-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-num"></span>
+          <h2 class="section-title">About Me</h2>
+        </div>
+
+        <div class="side-by-side">
+          <div class="media-slot about-photo">
+            <img src="images/fotofarid.jpeg" alt="Foto Farid Daeto Saputra" />
+          </div>
+
+          <div class="side-description">
+            <p>Saya merupakan lulusan S1 Teknik Informatika Universitas Islam Syekh Yusuf Tangerang yang memiliki kemampuan dalam mengoperasikan komputer dan Microsoft Office. Saya adalah pribadi yang disiplin, teliti, bertanggung jawab, dan mudah beradaptasi. Saya senang mempelajari hal-hal baru, memiliki kemampuan komunikasi yang baik, serta mampu bekerja secara mandiri maupun dalam tim. Saya memiliki motivasi tinggi untuk terus mengembangkan keterampilan, menambah pengalaman, dan memberikan kontribusi positif di lingkungan kerja.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 3. EDUCATION ================= -->
+    <section id="education" class="split-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-num"></span>
+          <h2 class="section-title">Education</h2>
+        </div>
+
+        <div class="side-by-side">
+          <div class="media-slot edu-photo">
+            <img src="images/unis-tangerang.jpg" alt="Kampus Universitas Islam Syekh Yusuf Tangerang" />
+          </div>
+
+          <div class="side-description">
+            <h3>UNIVERSITAS ISLAM SYEKH YUSUF</h3>
+            <div class="edu-meta">TEKNIK INFORMATIKA • 2022 – 2026</div>
+            <p>Menempuh pendidikan S1 Teknik Informatika di Universitas Islam Syekh Yusuf Tangerang dengan IPK 3,56. Selama perkuliahan, saya mempelajari dasar-dasar teknologi informasi, pemrograman, pengolahan data, serta pengembangan aplikasi. Saya juga mengerjakan proyek akademik yang berkaitan dengan penerapan teknologi untuk menyelesaikan permasalahan nyata, khususnya pengembangan prototype Internet of Things (IoT) untuk monitoring kualitas udara dalam ruangan menggunakan ESP32 dan aplikasi Blynk.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 4. SKILLS ================= -->
+    <section id="skills">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-num"></span>
+          <h2 class="section-title">Skills</h2>
+        </div>
+
+        <div class="skills-image-grid">
+          <div class="skill-img-card" title="HTML">
+            <img src="images/html.webp" alt="HTML" />
+          </div>
+          <div class="skill-img-card" title="CSS">
+            <img src="images/css.png" alt="CSS" />
+          </div>
+          <div class="skill-img-card" title="JavaScript">
+            <img src="images/javas.png" alt="JavaScript" />
+          </div>
+          <div class="skill-img-card" title="VS Code">
+            <img src="images/vscode.jpeg" alt="VS Code" />
+          </div>
+          <div class="skill-img-card" title="XAMPP">
+            <img src="images/xampp.png" alt="XAMPP" />
+          </div>
+          <div class="skill-img-card" title="NetBeans IDE">
+            <img src="images/nb.png" alt="NetBeans IDE" />
+          </div>
+          <div class="skill-img-card" title="Arduino IDE">
+            <img src="images/ardunide.jpeg" alt="Arduino IDE" />
+          </div>
+          <div class="skill-img-card" title="Canva">
+            <img src="images/canca.jpeg" alt="Canva" />
+          </div>
+          <div class="skill-img-card" title="Draw.io">
+            <img src="images/drwio.png" alt="Draw.io" />
+          </div>
+          <div class="skill-img-card" title="Word">
+            <img src="images/word.jpeg" alt="Word" />
+          </div>
+          <div class="skill-img-card" title="PowerPoint">
+            <img src="images/ppt.png" alt="PowerPoint" />
+          </div>
+          <div class="skill-img-card" title="Excel">
+            <img src="images/excel.png" alt="Excel" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 5. PROYEK ================= -->
+    <section id="proyek">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-num"></span>
+          <h2 class="section-title">Proyek</h2>
+        </div>
+
+        <div class="project-list">
+          <article class="project-item">
+            <div class="media-slot project-photo">
+              <img src="images/alat1.jpeg" alt="Prototype Monitoring Kualitas Udara Dalam Ruangan" />
+            </div>
+
+            <div class="project-info">
+              <div class="project-meta">2026 • TUGAS AKHIR</div>
+              <h3>MONITORING KUALITAS UDARA DALAM RUANGAN (IOT)</h3>
+              <p><strong>Masalah:</strong> Kurangnya pemantauan kualitas udara dalam ruangan secara real-time sehingga kondisi udara yang kurang baik sulit diketahui secara langsung.</p>
+              <p><strong>Pengerjaan &amp; Hasil:</strong> Membuat prototype IoT menggunakan ESP32, sensor MQ-135 dan DHT11 untuk memantau kualitas udara, suhu, dan kelembapan. Data ditampilkan melalui LCD dan aplikasi Blynk secara real-time, dilengkapi buzzer dan humidifier sebagai sistem peringatan otomatis.</p>
+              <div class="skill-tags">
+                <span class="tag">Internet Of Things</span>
+                <span class="tag">Arduino IDE</span>
+                <span class="tag">XAMPP</span>
+                <span class="tag">ESP 32</span>
+                <span class="tag">Sensor MQ-135 &amp; DHT 22</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-item">
+            <div class="media-slot project-photo">
+              <img src="images/bapas.png" alt="Sistem Informasi Balai Pemasyarakatan Kelas 1 Tangerang" />
+            </div>
+
+            <div class="project-info">
+              <div class="project-meta">2025 • LAPORAN MAGANG</div>
+              <h3>SISTEM INFORMASI BALAI PEMASYARAKATAN KELAS 1 TANGERANG</h3>
+              <p><strong>Masalah:</strong> Diperlukan pemeliharaan website secara berkala agar informasi dapat diakses dengan baik dan website tetap berfungsi secara optimal.</p>
+              <p><strong>Pengerjaan &amp; Hasil:</strong> Melakukan pemeliharaan website, pengecekan fungsi halaman, pembaruan informasi, serta membantu mengatasi kendala teknis. Hasilnya, website dapat berfungsi dengan lebih baik dan informasi tersaji secara lebih terstruktur.</p>
+              <div class="skill-tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">XAMPP</span>
+                <span class="tag">BOOTSTRAP</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 6. EXPERIENCE ================= -->
+    <section id="experience">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-num"></span>
+          <h2 class="section-title">Experience</h2>
+        </div>
+
+        <div class="timeline-list">
+          <div class="timeline-item">
+            <div class="timeline-year">OKTOBER 2025 – DESEMBER 2025</div>
+            <div class="timeline-content">
+              <h3>KULIAH KERJA PRAKTEK</h3>
+              <div class="timeline-sub">BALAI PEMASYARAKATAN KELAS 1 TANGERANG</div>
+              <p>Melaksanakan Kuliah Kerja Praktik di Balai Pemasyarakatan Kelas I Tangerang dengan membantu pemeliharaan website, melakukan pengecekan fungsi halaman, memperbarui informasi, serta membantu kegiatan administrasi dan operasional yang berkaitan dengan teknologi informasi. Kegiatan ini memberikan pengalaman dalam penerapan ilmu perkuliahan di lingkungan kerja secara langsung.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-year">JUNI 2025 – AGUSTUS 2025</div>
+            <div class="timeline-content">
+              <h3>PETUGAS PENCACAH LAPANGAN (SENSUS EKONOMI 2026)</h3>
+              <div class="timeline-sub">BADAN PUSAT STATISTIK</div>
+              <p>Melaksanakan kegiatan pendataan lapangan dalam Sensus Ekonomi 2026 dengan melakukan kunjungan ke pelaku usaha, mengumpulkan dan mencatat data sesuai kondisi di lapangan, serta memastikan informasi yang diperoleh akurat dan lengkap. Bertanggung jawab menjaga komunikasi yang baik dengan responden dan menyelesaikan pendataan sesuai prosedur yang ditetapkan oleh Badan Pusat Statistik.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 7. CERTIFICATION ================= -->
+    <section id="certification">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-num"></span>
+          <h2 class="section-title">Certification</h2>
+        </div>
+
+        <div class="timeline-list">
+          <div class="timeline-item">
+            <div class="timeline-year">2026</div>
+            <div class="timeline-content">
+              <h3>ADVANCED OFFICE OPERATOR</h3>
+              <div class="timeline-sub">BNSP</div>
+              <p>Mengikuti pelatihan Advanced Office Operator untuk meningkatkan keterampilan dalam mengoperasikan Microsoft Office, khususnya Microsoft Word, Excel, dan PowerPoint, termasuk pengolahan dokumen, pengelolaan data, pembuatan laporan, serta penyusunan presentasi secara efektif dan profesional.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 8. KONTAK ================= -->
+    <section id="kontak">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-num"></span>
+          <h2 class="section-title">Kontak</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div>
+            <p>Hubungi Saya</p>
+            <ul class="contact-links">
+              <li>Email: <a href="mailto:fariddaetos@gmail.com">fariddaetos@gmail.com</a></li>
+              <li>LinkedIn: <a href="#" target="_blank">Farid Daeto Saputra</a></li>
+              <li>WhatsApp: <a href="https://wa.me/6289601223395" target="_blank">089601223395</a></li>
+              <li>Instagram: <a href="https://instagram.com/frddssp_" target="_blank">frddssp_</a></li>
+            </ul>
+          </div>
+
+          <form class="contact-form" id="contactForm">
+            <input type="text" id="senderName" placeholder="Nama Anda" required />
+            <input type="email" id="senderEmail" placeholder="Email Anda" required />
+            <textarea id="senderMessage" rows="4" placeholder="Tulis pesan singkat..." required></textarea>
+            <button type="submit" class="btn-primary">Kirim Pesan</button>
+            <p id="formStatus" class="form-status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      © <span id="year"></span> fariddaetos
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
